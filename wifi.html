@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EDU WIFI Hotspot 5G</title>
+    <style>
+        /* CSS STYLES */
+        :root {
+            --primary-bg: linear-gradient(45deg, red, black, green, white, yellow, grey, orange);
+            --card-blue: #00008B;
+            --accent-olive: #808054;
+        }
+
+        body {
+            border-radius: 20px;
+            border: 20px solid rgb(15, 0, 0);
+            margin: 0;
+            padding: 15px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: var(--primary-bg);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            transition: background 0.1s linear;
+        }
+
+        h1 {
+            background: white;
+            padding: 15px 30px;
+            font-size: 1.8rem;
+            text-align: center;
+            border-radius: 50px;
+            border: 5px solid rebeccapurple;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            width: 90%;
+            max-width: 500px;
+        }
+
+        section {
+            background: rgba(255, 255, 255, 0.95);
+            width: 95%;
+            max-width: 600px;
+            padding: 20px;
+            border-radius: 25px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        ol {
+            display: flex;
+            justify-content: space-between;
+            padding: 0;
+            margin-bottom: 20px;
+            gap: 10px;
+        }
+
+        li {
+            list-style: none;
+            background: black;
+            padding: 8px 12px;
+            border: 2px solid olive;
+            border-radius: 15px;
+            color: white;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            cursor: pointer;
+            flex: 1;
+            text-align: center;
+        }
+
+        details {
+            background-color: aliceblue;
+            border: 2px solid olive;
+            border-radius: 20px;
+            padding: 1rem;
+            margin-bottom: 15px;
+        }
+
+        summary {
+            font-weight: bold;
+            font-size: 1.2rem;
+            cursor: pointer;
+            padding: 5px;
+        }
+
+        .plans-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .plan-card {
+            background: var(--card-blue);
+            padding: 15px;
+            border-radius: 15px;
+            border: 2px solid white;
+            text-align: center;
+            color: white;
+        }
+
+        .plan-card h3 {
+            margin: 0;
+            font-size: 1rem;
+            background: white;
+            color: black;
+            padding: 10px;
+            border-radius: 10px;
+        }
+
+        .price-tag {
+            background-color: aqua;
+            color: darkblue;
+            padding: 5px;
+            margin: 10px 0;
+            border-radius: 10px;
+            display: inline-block;
+            font-weight: bold;
+        }
+
+        button {
+            background: var(--accent-olive);
+            color: white;
+            border-radius: 20px;
+            border: none;
+            padding: 10px 15px;
+            width: 100%;
+            cursor: pointer;
+            font-weight: bold;
+            transition: transform 0.2s;
+        }
+
+        button:active {
+            transform: scale(0.95);
+        }
+
+        .voucher-section {
+            margin-top: 20px;
+            padding: 15px;
+            border-top: 2px dashed #ccc;
+        }
+
+        input {
+            width: 80%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-radius: 10px;
+            border: 1px solid #ccc;
+        }
+
+        footer {
+            margin-top: auto;
+            color: white;
+            padding: 20px;
+            font-weight: bold;
+        }
+    .me{
+        background: white; 
+        color: black;
+            border: 2px solid olive;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            text-transform: lowercase;
+            cursor: pointer;
+            flex: 1;
+            text-align: center;
+        
+    }
+    
+    
+    h2{
+        background: grey;
+        padding: 1rem;
+        border: 2px solid black;
+        text-transform: capitalize;
+        
+    }
+    </style>
+</head>
+<body>
+
+    <h1>Edu Wifi Hotspot 5G
+        <h2>any problem contact
+            <ol >
+                <li class="me">Tel:0706407311</li>
+                <li class="me">Email:edujrn@gmail.com</li>
+            </ol>
+            
+        </h2>
+        
+    </h1>
+
+    <section>
+        <ol>
+            <li onclick="alert('Scroll down to see plans!')">Plans</li>
+            <li onclick="document.getElementById('voucher-input').focus()">Voucher</li>
+            <li onclick="location.reload()">Reconnect</li>
+        </ol>
+
+        <details open>
+            <summary>Select Plan & Pay</summary>
+            <div class="plans-container">
+                <div class="plan-card">
+                    <h3>3HRS UNLIMITED</h3>
+                    <div class="price-tag">Ksh 10</div>
+                    <button onclick="pay('3 Hours', 10)">BUY NOW</button>
+                </div>
+                <div class="plan-card">
+                    <h3>6HRS UNLIMITED</h3>
+                    <div class="price-tag">Ksh 20</div>
+                    <button onclick="pay('6 Hours', 20)">BUY NOW</button>
+                </div>
+                <div class="plan-card">
+                    <h3>24HRS UNLIMITED</h3>
+                    <div class="price-tag">Ksh 50</div>
+                    <button onclick="pay('24 Hours', 50)">BUY NOW</button>
+                </div>
+                <div class="plan-card">
+                    <h3>1WK UNLIMITED</h3>
+                    <div class="price-tag">Ksh 60</div>
+                    <button onclick="pay('1 Weeks', 60)">BUY NOW</button>
+                </div>
+                
+                <div class="plan-card">
+                    <h3> 2WKS UNLIMITED</h3>
+                    <div class="price-tag">Ksh 100</div>
+                    <button onclick="pay(' 2 Weeks', 100)">BUY NOW</button>
+                </div>
+            
+                <div class="plan-card">
+                    <h3>3WKS UNLIMITED</h3>
+                    <div class="price-tag">Ksh 200</div>
+                    <button onclick="p"('5weeks'', 200)">BUY NOW</button>
+                </div>
+        </details>
+
+        <div class="voucher-section">
+            <h3>Already have a Voucher?</h3>
+            <input type="text" id="voucher-input" placeholder="Enter Voucher Code">
+            <button style="background: black;" onclick="login()">CONNECT</button>
+        </div>
+    </section>
+
+    <footer>@2026 | Edu Wifi Hotspot. 
+     Best net for 5G devices</footer>
+
+    <script>
+        /* JAVASCRIPT LOGIC */
+
+        // 1. Dynamic Background Animation
+        let angle = 45;
+        function animateBg() {
+            angle = (angle + 0.3) % 360;
+            document.body.style.background = `linear-gradient(${angle}deg, red, black, green, white, yellow, grey, orange)`;
+            requestAnimationFrame(animateBg);
+        }
+        animateBg();
+
+        // 2. M-Pesa Payment Simulation
+        function pay(plan, amount) {
+            const phone = prompt(`Buying ${plan} for Ksh ${amount}.\nEnter M-Pesa phone number:`, "07/01");
+            
+            if (phone && phone.length >= 10) {
+                alert(`STK Push sent to ${phone}. Please enter your M-Pesa PIN on your phone.`);
+                
+                // Simulate waiting for payment
+                setTimeout(() => {
+                    alert("Payment Verified! Your high-speed 5G session has started.");
+                }, 4000);
+            } else if (phone !== null) {
+                alert("Please enter a valid phone number.");
+            }
+        }
+
+        // 3. Voucher Login Simulation
+        function login() {
+            const code = document.getElementById('voucher-input').value;
+            if (code.length > 3) {
+                alert("Validating voucher: " + code + "...");
+                setTimeout(() => {
+                    alert("Connected Successfully!");
+                }, 2000);
+            } else {
+                alert("Please enter a valid voucher code.");
+            }
+        }
+    </script>
+</body>
+</html>
